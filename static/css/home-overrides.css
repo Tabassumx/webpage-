@@ -1,0 +1,11 @@
+@media(min-width:761px){section.hero{padding-top:80px}section.hero>div{max-width:min(620px,46vw)}.hero h1{font-size:clamp(38px,min(6.4vw,12vh),104px)}#rot{font-size:clamp(26px,min(4vw,6vh),52px)}}
+section.end{justify-content:center!important;align-items:flex-end;text-align:center;padding-bottom:6vh}section.end>div{max-width:800px}
+#dlg{width:100%;height:100%;max-width:100%;max-height:100%;margin:0;border:0;border-radius:0;padding:24px;background:radial-gradient(circle at 15% 20%,#2740ff77,transparent 45%),radial-gradient(circle at 85% 80%,#a12cff66,transparent 45%),#000}.pane{max-width:400px;margin:6vh auto}.pane h2{font-size:42px}.pane #go{width:100%}.pane a{color:#8ab4f8}
+.pane label{display:block;margin:10px 0;font-size:14px}.pane input[type=radio],.pane input[type=checkbox]{display:inline;width:auto;margin-right:8px}.block>p{margin-top:12px}@media(max-width:1000px){nav a{display:none}}.hero h1{font-size:clamp(36px,min(5vw,8.5vh),84px)}
+.card,.card:hover{background:none;border:0;border-radius:0;backdrop-filter:none;padding:10px 0;}.grid{gap:56px 48px;margin-top:56px}.card h3{font-size:26px;margin:8px 0 12px}.card h2{font-size:clamp(56px,9vw,128px)}
+.find a{border:0;padding:8px 0;margin-right:32px;text-decoration:underline;text-underline-offset:6px}
+.fx{opacity:0;transform:translateY(80px) scale(.96);filter:blur(8px);transition:opacity .9s,transform 1s cubic-bezier(.2,.8,.2,1),filter .9s}.fx.in{opacity:1;transform:none;filter:none}
+@media(prefers-reduced-motion:reduce){.fx{opacity:1;transform:none;filter:none;transition:none}}
+body{font-size:16px}h2{font-size:clamp(28px,min(4vw,7vh),52px)!important;margin-bottom:14px}.card h2{font-size:clamp(44px,6vw,80px)!important}.card h3{font-size:20px}
+.block{padding:9vh 7vw}.grid{gap:32px 36px;margin-top:32px}section.hero{padding-top:76px}.hero h1{font-size:clamp(32px,min(4.4vw,7.5vh),68px);margin-bottom:12px}#rot{font-size:clamp(22px,min(3vw,4.5vh),36px)}.more{margin-top:10px}.pane{margin:2vh auto}.pane h2{font-size:32px!important}
+.block,section{scroll-margin-top:64px}

@@ -1,0 +1,13 @@
+/* white theme */
+body{background:#fff;color:#172033}p,.more span{color:#4a5270}
+.orb{opacity:.16}.par{color:#1720330d}
+h1,h2{background-image:linear-gradient(90deg,#172033,#5b3fd1,#c22f62,#172033)}
+section>div{text-shadow:0 0 18px #fff,0 0 6px #fff}
+nav{background:#fffd;border-bottom:1px solid #17203318}nav a{color:#3b4363}
+button,.more a{background:#172033;color:#fff}button.q{background:#fff;color:#172033;border:1px solid #17203355}
+.more a:hover{box-shadow:0 0 34px #1a5fdc55}
+#rot{color:#1a5fdc}.cur{border-color:#0c8f80}.card small{color:#8a5a00}
+input,textarea,select{background:#fff;color:#172033;border-color:#17203340}
+dialog{background:#fff;color:#172033;border-color:#17203322}dialog::backdrop{background:#17203355}
+#dlg{background:radial-gradient(circle at 15% 20%,#2740ff1f,transparent 45%),radial-gradient(circle at 85% 80%,#a12cff1a,transparent 45%),#fff}
+.pane a,.find a{color:#1a5fdc}
